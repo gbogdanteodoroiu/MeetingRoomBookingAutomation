@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Rooms Response Schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "capacity": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "location": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "capacity",
+      "location"
+    ],
+    "additionalProperties": false,
+    "minProperties": 4,
+    "maxProperties": 4
+  }
+}
