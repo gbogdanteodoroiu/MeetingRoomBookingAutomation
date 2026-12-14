@@ -174,7 +174,3 @@ Stop the application:
 ```bash
   docker compose down
 ```
-=======
-# MeetingRoomBookingAutomation
-MeetingRoomBookingAutomation
->>>>>>> cc9d6a9a6e63a65b1302b6ce67915af19ec888fc
