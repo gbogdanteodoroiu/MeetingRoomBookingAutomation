@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Meeting Room Booking API – Automated Tests
 
 ## 1. Project Overview
